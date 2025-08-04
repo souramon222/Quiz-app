@@ -85,7 +85,7 @@ const Quiz = () => {
 
   return (
     <div className='bg-white p-8 space-y-5 rounded'>
-        <h1 className='text-3xl font-semibold'>QUIZ <span className='text-fuchsia-700'>Master</span></h1>
+        <h1 className='text-3xl font-semibold'>QUIZS <span className='text-fuchsia-700'>Master</span></h1>
         <hr className='bg-gray-400 h-[2px]'/>
         {result?<></>:  //if triggered provide nothing otherwise show the under section
         <>
